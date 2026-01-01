@@ -1,0 +1,17 @@
+# Virtual environment
+.venv310/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# CSV files (if generated)
+simulation_comparison_new.csv
